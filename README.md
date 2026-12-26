@@ -1,5 +1,5 @@
 # NiceGUI 6-DOF Drone Simulator & GCS
-
+![Интерфейс симулятора](assets/dron.png)
 Интерактивный 3D-симулятор полета дрона и наземная станция управления (Ground Control Station), написанные на Python с использованием **NiceGUI** и **Three.js**.
 
 ## Возможности
