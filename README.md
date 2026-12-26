@@ -13,7 +13,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com/mikheevart/NiceGUI-FPV-Drone-Simulator)
    cd nicegui-drone-simulator
    ```
 
